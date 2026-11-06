@@ -9,6 +9,10 @@
 > 引擎代码重构中，详情见仓库**EtherEngineRefactor**：https://github.com/VoidmatrixHeathcliff/EtherEngineRefactor  
 > 
 > Project code refactoring, see the **EtherEngineRefactor** repository for details: https://github.com/VoidmatrixHeathcliff/EtherEngineRefactor
+>
+> 欢迎关注正在维护的更完善的自研引擎项目：https://github.com/VoidmatrixHeathcliff/VoidNovelEngine
+>
+> 以及VoidNovelEngine与大家见面的第一个视频：https://www.bilibili.com/video/BV1v2i3B7EqE/
 
 **EtherEngine** 旨在提供一套跨平台的 Lua 接口，供游戏开发使用（当前版本仅支持 2D 游戏），功能涵盖 **图形、媒体、交互、网络** 等方面，目前仍在不断开发和完善中；API 在设计过程中首先考虑的是 **简洁** 和 **易用性**，**EtherEngine** 可以帮你快速建立起几乎所有类型游戏的演示框架甚至是一个已经可以直接发布的游戏。如果您对本项目感兴趣，欢迎为项目贡献代码或留下您的使用建议，记得点亮右上角的小星星哦 ~  
 
